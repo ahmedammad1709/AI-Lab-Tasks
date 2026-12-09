@@ -1,0 +1,30 @@
+# Personal extras (old notebooks, exam prep, html files) - remove this line if you want them on GitHub
+extras/
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Files created when running the labs
+*.log
+result_image*.png
+canny_thresholds_image*.png
+runs/
+yolov5/
+input-videos/
+test_images*/
+beans/
+
+# Word temp/lock files
+~$*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
